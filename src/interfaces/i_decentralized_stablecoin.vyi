@@ -1,0 +1,16 @@
+# pragma version 0.4.3
+"""
+@license MIT 
+@title i_dsc
+@author ...
+@notice Interface for DSC
+"""
+
+
+@external
+def burn_from(owner:address, amount:uint256):
+    ...
+
+@external
+def mint(owner:address, amount:uint256):
+    ...
